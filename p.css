@@ -16,3 +16,14 @@
 :root:root:root .epd-mt .xstore-wishlist{position:absolute;right:10px;top:calc(min(72vw,340px)*.75 + 10px);width:44px;height:44px;border:1.5px solid #bbb;border-radius:4px;background:#fff;color:#141414;display:grid;place-items:center;font-size:0}
 :root:root:root .epd-mt .xstore-wishlist .et-icon,:root:root:root .epd-mt .xstore-wishlist svg+svg{display:none}:root:root:root .epd-mt .xstore-wishlist[data-action=remove]{background:#AA8800;border-color:#AA8800;color:#000}:root:root:root .epd-mt .xstore-wishlist[data-action=remove] svg{display:none}:root:root:root .epd-mt .xstore-wishlist[data-action=remove] svg+svg{display:block}
 :root:root:root .epd-mt .epd-ct{padding:0}
+:root:root:root [data-id=c17f25e4] a[href*='/product-tag/the-']:not(:only-child){display:none}
+@media(max-width:900px){:root:root:root [data-id='3478d867']{grid-row:1}}
+:root:root:root .epd-mt{grid-row:3}
+:root:root:root :is([data-id='8b47e213'],[data-id=eca5f4f7]){scrollbar-width:none}
+:root:root:root :is([data-id='8b47e213'],[data-id=eca5f4f7])::-webkit-scrollbar{display:none}
+/* Πρώτη οθόνη: τα κουμπιά και η υπόδειξη φαίνονται ολόκληρα πάνω από το κάτω μενού */
+@media(max-width:900px){:root:root:root [data-id='8ac12229']{height:calc(100svh - var(--hb) - var(--ft))}:root:root:root [data-id='8ac12229'] .epd-dn{bottom:44px;height:44px}:root:root:root [data-id='8ac12229'] .epd-dn i{height:32px}:root:root:root [data-id='49f7cee8']{padding-bottom:94px}}
+/* Κατά παραγγελία */
+:root:root:root .epd-mo{padding:14px 0;border-top:1px solid #d4d4d4;display:block}:root:root:root .epd-mo span{color:#5b5b5b;display:block;font-size:14px}:root:root:root .epd-mo p{margin:2px 0 14px}
+:root:root:root .epd-mo a{display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 18px;border-radius:4px;background:#AA8800;color:#000;font-weight:600;text-align:center;line-height:1.25;text-decoration:none}
+:root:root:root [data-id='75da59d7'] a{display:inline-block;min-height:44px;line-height:44px;font-size:15px;font-weight:400;text-decoration:underline;text-underline-offset:5px}
