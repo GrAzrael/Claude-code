@@ -6,13 +6,13 @@
 :root:root:root [data-id=c17f25e4]{display:flex;flex-wrap:wrap;gap:8px}
 :root:root:root [data-id=c17f25e4] a{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0 13px;border:1px solid #bdb7aa;border-radius:4px;text-decoration:none;font-size:14px;font-weight:600}
 /* Ταιριάζει με */
-:root:root .epd-mt{grid-column:1/-1;width:auto;min-width:0;margin-top:10px}
-@media(min-width:601px){:root:root .epd-mt{grid-column:2/-1}}
-:root:root .epd-mt h3{font-size:clamp(21px,1.9vw,28px);line-height:1.15;letter-spacing:-.025em;font-weight:700;margin:0 0 16px}
-:root:root .epd-mt ul{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}:root:root .epd-mt ul::-webkit-scrollbar{display:none}
-:root:root .epd-mt li{flex:none;width:min(72vw,340px);scroll-snap-align:start;background:#fff;color:#141414;border-radius:4px;overflow:hidden;position:relative;display:block;border:0;padding:0}
-:root:root .epd-mt li>a:first-child{display:block;text-decoration:none}:root:root .epd-mt img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff}
-:root:root .epd-mt b{display:block;font-weight:700;padding:12px 62px 0 16px;line-height:1.25}:root:root .epd-mt span{display:block;font-size:14px;color:#5b574f;padding:0 62px 0 16px}:root:root .epd-mt p{padding:10px 16px 18px;font-size:15.5px;line-height:1.45}
-:root:root .epd-mt .xstore-wishlist{position:absolute;right:10px;top:calc(min(72vw,340px)*.75 + 10px);width:44px;height:44px;border:1.5px solid #bbb;border-radius:4px;background:#fff;color:#141414;display:grid;place-items:center;font-size:0}
-:root:root .epd-mt .xstore-wishlist .et-icon,:root:root .epd-mt .xstore-wishlist svg+svg{display:none}:root:root .epd-mt .xstore-wishlist[data-action=remove]{background:#AA8800;border-color:#AA8800;color:#000}:root:root .epd-mt .xstore-wishlist[data-action=remove] svg{display:none}:root:root .epd-mt .xstore-wishlist[data-action=remove] svg+svg{display:block}
-:root:root .epd-mt .epd-ct{padding:0}
+:root:root:root .epd-mt{grid-column:1/-1;width:auto;min-width:0;margin-top:10px}
+@media(min-width:601px){:root:root:root .epd-mt{grid-column:2/-1}}
+:root:root:root .epd-mt h3{font-size:clamp(21px,1.9vw,28px);line-height:1.15;letter-spacing:-.025em;font-weight:700;margin:0 0 16px}
+:root:root:root .epd-mt ul{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}:root:root:root .epd-mt ul::-webkit-scrollbar{display:none}
+:root:root:root .epd-mt li{flex:none;width:min(72vw,340px);scroll-snap-align:start;background:#fff;color:#141414;border-radius:4px;overflow:hidden;position:relative;display:block;border:0;padding:0}
+:root:root:root .epd-mt li>a:first-child{display:block;text-decoration:none}:root:root:root .epd-mt img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff}
+:root:root:root .epd-mt b{display:block;font-weight:700;padding:12px 62px 0 16px;line-height:1.25}:root:root:root .epd-mt span{display:block;font-size:14px;color:#5b574f;padding:0 62px 0 16px}:root:root:root .epd-mt p{padding:10px 16px 18px;font-size:15.5px;line-height:1.45}
+:root:root:root .epd-mt .xstore-wishlist{position:absolute;right:10px;top:calc(min(72vw,340px)*.75 + 10px);width:44px;height:44px;border:1.5px solid #bbb;border-radius:4px;background:#fff;color:#141414;display:grid;place-items:center;font-size:0}
+:root:root:root .epd-mt .xstore-wishlist .et-icon,:root:root:root .epd-mt .xstore-wishlist svg+svg{display:none}:root:root:root .epd-mt .xstore-wishlist[data-action=remove]{background:#AA8800;border-color:#AA8800;color:#000}:root:root:root .epd-mt .xstore-wishlist[data-action=remove] svg{display:none}:root:root:root .epd-mt .xstore-wishlist[data-action=remove] svg+svg{display:block}
+:root:root:root .epd-mt .epd-ct{padding:0}
