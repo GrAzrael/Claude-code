@@ -37,7 +37,10 @@ html:not(#a) [data-id="1ed9910e"]>span{top:calc(var(--ih) - 22px)!important;righ
 html:not(#a) [data-id="3c12cbab"]{top:calc(var(--ih) + 20px)!important;bottom:auto!important;padding-left:calc(var(--pad) + 62px)!important}
 html:not(#a) [data-id="3c12cbab"]>*{align-self:start!important}
 html:not(#a) [data-id="3c12cbab"]>*>:first-child{font-size:clamp(23px,7vw,30px)!important}
-html:not(#a) [data-id="21df8b35"]>*>:first-child{height:auto!important;aspect-ratio:4/3!important}
+html:not(#a) .epd-pn{justify-content:center!important}
+html:not(#a) .epd-pn>[data-id="21df8b35"]{flex:none!important;height:auto!important}
+html:not(#a) [data-id="21df8b35"]>*{height:auto!important}
+html:not(#a) [data-id="21df8b35"]>*>:first-child{flex:none!important;height:auto!important;aspect-ratio:4/3!important}
 html:not(#a) [data-id="21df8b35"]>*>:first-child:after{background:linear-gradient(rgba(0,0,0,.55),transparent 50%)!important}
 html:not(#a) [data-id="21df8b35"]>*>:first-child>span{top:auto!important;bottom:10px!important}
 html:not(#a) [data-id="21df8b35"]>*>:last-child{padding:14px 16px 10px!important}
@@ -59,7 +62,10 @@ const rail=$('21df8b35'),K=rail?[...rail.children].map(l=>l.firstElementChild):[
 const draw=()=>{q=0;const on=!tab.matches;D.forEach(d=>d.classList.toggle('epd-gy',on));K.forEach(f=>f.classList.toggle('epd-gy',on));if(!on)return;const W=st.clientWidth,m=W<=900,h=st.clientHeight,op=W-2*(m?Math.max(46,W*.13):Math.max(90,W*.085)),pad=m?16:Math.min(60,W*.04),snap=g=>calm?+(g>.5):e(g);
 D.forEach((d,n)=>{const w=parseFloat(d.style.width)||d.offsetWidth,L=H[n].offsetWidth/100,cap=m?Math.min(h*.125,96):Math.min(h*.2,W*.12);set(H[n],w,snap(c((w-W*.4)/(op*.97-W*.4))),Math.min(w*(m?.6:.42),cap,(d.offsetHeight-34)/L),Math.min((op-2*pad)/L,cap),Math.min(18,w*.12),m?20:26,pad)});
 // THE LOOKS: γυρίζει όταν η σύνθεση έρχεται στο κέντρο
-const V=innerHeight,b=rail&&rail.getBoundingClientRect();if(!b||b.top>V*1.3||b.bottom<-V*.3)return;const v=c((V*.72-b.top)/(V*.42));
+const V=innerHeight,b=rail&&rail.getBoundingClientRect();if(!b||b.top>V*1.3||b.bottom<-V*.3)return;const v=c((V*.86-b.top)/(V*.4));
 K.forEach((f,n)=>{const r=f.getBoundingClientRect(),w=r.width,L=Z[n].offsetWidth/100,s=c(1.15-Math.abs(r.left+w/2-W/2)/(w*.6)),F=m?44:Math.min(76,w*.1);set(Z[n],w,snap(v*s),Math.min(F,(r.height-34)/L),Math.min(m?46:F,(w-(m?32:170))/L),14,14,16)})},ask=()=>{q||=requestAnimationFrame(()=>requestAnimationFrame(draw))},now=()=>{q||=requestAnimationFrame(draw)};
-rail&&rail.addEventListener('scroll',now,{passive:true});addEventListener('scroll',now,{passive:true});addEventListener('resize',ask);addEventListener('load',ask);document.fonts&&document.fonts.ready.then(ask);draw()};
+rail&&rail.addEventListener('scroll',now,{passive:true});
+// κινητό: η επικεφαλίδα THE LOOKS μένει μαζί με τις συνθέσεις όταν χωρά
+const hd=$('3da4a225'),pn=rail&&rail.closest('.epd-pn'),lk=pn&&pn.parentNode,fit=()=>{if(!hd||!lk)return;const ok=innerWidth<600&&hd.offsetHeight+rail.offsetHeight+100<=pn.clientHeight;if(ok&&hd.parentNode!==pn)pn.prepend(hd);if(!ok&&hd.parentNode===pn)lk.before(hd)};fit();addEventListener('load',fit);addEventListener('resize',fit);
+addEventListener('scroll',now,{passive:true});addEventListener('resize',ask);addEventListener('load',ask);document.fonts&&document.fonts.ready.then(ask);draw()};
 document.readyState==='loading'?addEventListener('DOMContentLoaded',()=>setTimeout(go,0)):setTimeout(go,0)})();</script>
