@@ -1,0 +1,8 @@
+/* 26/12 18:10 Άδειες κατηγορίες: πρόσκληση για κατά παραγγελία. Πλαϊνό περιθώριο στο «Στις διαστάσεις του χώρου σας» */
+:root:root:root [data-id='ee1d25b6']>[data-id='168342be'].full{margin:0}
+:root:root:root .epd-em{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px clamp(24px,5vw,90px);align-items:end;padding:clamp(18px,3vw,44px) var(--pad) clamp(44px,6vw,90px)}
+:root:root:root .epd-em .ld{font-size:clamp(27px,3.2vw,50px);line-height:1.08;letter-spacing:-.035em;font-weight:700;text-wrap:balance}
+:root:root:root .epd-em .bt{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+:root:root:root .epd-em .bt a{display:inline-flex;align-items:center;justify-content:center;width:auto;min-height:52px;padding:0 22px;border-radius:4px;background:#141414;color:#fff;font-weight:600;line-height:1.25;text-align:center}:root:root:root .epd-em .bt .o{background:transparent;color:#141414;box-shadow:inset 0 0 0 1.5px #141414}
+:root:root [data-id='1ff4f1ae'] img.epd-arm{object-position:50% 78%}
+@media(max-width:900px){:root:root:root .epd-em{grid-template-columns:minmax(0,1fr)}:root:root [data-id='1ff4f1ae'] img.epd-arm{object-position:8% 80%}:root:root:root [data-id='ee1d25b6'] .wp figure>img.epd-arm{object-position:9% 60%}}

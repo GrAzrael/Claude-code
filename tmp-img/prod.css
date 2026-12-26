@@ -1,0 +1,22 @@
+/* 26/12 18:10 Προϊόν χωρίς εικόνα χώρου: ολόκληρο το έπιπλο, ο τίτλος δίπλα του */
+:root:root:root:root:root [data-id='e5f668bc'].js:not(.rm) img[data-id='935e5dee']{position:absolute;left:25%!important;right:auto;top:5%!important;width:72%!important;height:88%!important;transform:none!important;object-fit:contain!important}
+:root:root:root:root:root [data-id='c69985d8']:has(.js:not(.rm)){height:220vh!important}:root:root:root:root:root [data-id='c69985d8']:has(.js:not(.rm)):not(:has(.s1+.s1)){height:auto!important}
+:root:root:root:root:root [data-id='29c2a088']:not(:has(.s1)){display:none}
+@media(max-width:900px){:root:root:root:root:root [data-id='8ac12229']:has(.js):not(:has(.s1)) [data-id='e5f668bc']{height:calc(100% - 205px)}:root:root:root:root:root [data-id='8ac12229']:has(.js):not(:has(.s1)) [data-id='49f7cee8']{top:calc(100% - 205px)}:root:root:root:root:root [data-id='e5f668bc'].js:not(.rm) img[data-id='935e5dee']{left:27%!important;width:71%!important}}
+/* Κενές ενότητες δεν φαίνονται */
+:root:root:root:root:root [data-id='ebb120b9']:has([data-id='560f5df5'][hidden]):has([data-id='680287d2'][hidden]){display:none}
+:root:root:root:root:root [data-id='3436f380']:has([data-id='ed175d91'][hidden]):has([data-id='d3626ba'][hidden]):has([data-id='9e6aa268'][hidden]):not(:has(.epd-mo)):not(:has([data-id='18dab994'] button)){display:none}
+/* Διάταξη καναπέ με εικόνα, λίστα διαστάσεων */
+:root:root:root .epd-ds [data-id='b966622b'] i{display:flex;justify-content:space-between;gap:14px;padding:5px 0;font-weight:400}:root:root:root .epd-ds [data-id='b966622b'] i:first-child{padding-top:0}:root:root:root .epd-ds [data-id='b966622b'] b{font-weight:600}
+:root:root:root .epd-ly{border-top:1px solid #d4d4d4;padding:16px 0}
+:root:root:root .epd-ly .im{position:relative;aspect-ratio:5/3;overflow:hidden;background:#fff;display:none}:root:root:root :is(.epd-ly .im,.epd-lb) img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain;opacity:0;transition:opacity .35s}:root:root:root :is(.epd-ly .im,.epd-lb) img.on{opacity:1}:root:root:root :is(.epd-ly .im,.epd-lb) img.mi{transform:scaleX(-1)}
+:root:root:root [data-id='84cc04ef']{position:relative}:root:root:root .epd-lb{position:absolute;inset:0;background:#fff;visibility:hidden}:root:root:root .epd-on .epd-lb{visibility:visible}:root:root:root .epd-on>img{visibility:hidden}
+:root:root:root .epd-ly .tb{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border-bottom:1.5px solid #cfcac0}
+:root:root:root .epd-ly .tb button{all:unset;box-sizing:border-box;cursor:pointer;text-align:center;min-height:52px;margin-bottom:-1.5px;padding:4px 2px;border-bottom:4px solid transparent;font:600 16px/1.2 Geologica,Arial,sans-serif;color:#5b574f}:root:root:root .epd-ly .tb button[aria-pressed=true]{border-color:#AA8800;color:#141414}
+:root:root:root .epd-ly .sz{font-size:clamp(28px,2.6vw,40px);line-height:1.1;letter-spacing:-.03em;font-weight:700;margin-top:18px}:root:root:root .epd-ly .ot{color:#5b5b5b;font-size:15px;margin-top:4px;min-height:1.6em}
+:root:root:root .epd-ly .sd{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 14px;margin-top:10px;min-height:46px}:root:root:root .epd-ly .sd.no{visibility:hidden}:root:root:root .epd-ly .sd div{display:flex;gap:6px;width:auto}
+:root:root:root .epd-ly .sd button{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 13px;border:1.5px solid #bbb;border-radius:4px;font:500 15px/41px Geologica,Arial,sans-serif;color:#141414}:root:root:root .epd-ly .sd button[aria-pressed=true]{background:#141414;color:#fff;border-color:#141414}
+:root:root:root .epd-ly button:focus-visible{outline:3px solid #AA8800;outline-offset:2px}
+@media(max-width:900px){:root:root:root .epd-ly .im{display:block}:root:root:root:root:root [data-id='84cc04ef'].epd-dk{display:none}:root:root:root:root:root [data-id='84cc04ef']:not(.epd-dk) .epd-lb{display:none}:root:root:root [data-id='84cc04ef'] img[data-id]{visibility:visible}}
+@media(max-width:400px){:root:root:root .epd-ly .tb button{font-size:14px;letter-spacing:-.01em}}
+@media(max-width:350px){:root:root:root .epd-ly .tb button{font-size:12.5px;letter-spacing:-.02em}}
