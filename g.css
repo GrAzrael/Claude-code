@@ -1,0 +1,24 @@
+/* 26/12 17:20 Κεφαλίδα υπολογιστή 72px: οι σταθερές οθόνες ξεκινούν κάτω από αυτήν */
+@media(min-width:992px){.template-content .elementor>[data-id]{--hb:72px!important}}
+/* Κουμπιά πάνω σε εικόνα */
+:root:root:root :is([data-id='f7ebf66b'],[data-id='d7a4f17b'],[data-id='a094e297'])>a,:root:root:root [data-id='9ae85c82']{background:rgba(12,12,12,.8)!important;color:#d9b43a!important;box-shadow:inset 0 0 0 1px #AA8800!important;border:0!important;font-weight:400!important;letter-spacing:.005em}
+:root:root:root :is([data-id='f7ebf66b'],[data-id='d7a4f17b'],[data-id='a094e297'])>a:is(:hover,:focus-visible),:root:root:root [data-id='9ae85c82']:is(:hover,:focus-visible){background:#141414!important;color:#fff!important}
+/* Υποδείξεις κύλισης */
+:root:root .epd-dn{all:unset;box-sizing:border-box;cursor:pointer;position:absolute;z-index:5;left:50%;bottom:10px;width:44px;height:52px;margin-left:-22px;display:grid;place-items:center;transition:opacity .4s}
+:root:root .epd-dn i{position:relative;display:block;width:2px;height:40px;background:rgba(170,136,0,.4);overflow:hidden}
+:root:root .epd-dn i:after{content:"";position:absolute;left:0;top:0;width:2px;height:16px;background:#d9b43a;animation:epddn 1.9s ease-in-out infinite}
+@keyframes epddn{0%{transform:translateY(-16px)}70%,100%{transform:translateY(40px)}}
+:root:root .epd-dn.off{opacity:0;visibility:hidden;pointer-events:none}
+:root:root .epd-ct{display:flex;align-items:center;gap:12px;width:auto;margin:14px 0 0;padding:0 var(--pad,20px);min-height:44px}:root:root .epd-ct[hidden]{display:none}
+:root:root .epd-ct>div{flex:1;height:2px;position:relative;background:rgba(128,128,128,.4)}:root:root .epd-ct>div i{position:absolute;top:0;left:0;height:2px;background:#AA8800}
+:root:root .epd-ct button{all:unset;box-sizing:border-box;cursor:pointer;width:44px;height:44px;border:1.5px solid currentColor;border-radius:4px;display:grid;place-items:center;color:inherit;background:none}
+:root:root .epd-ct button:disabled{opacity:.3;cursor:default}:root:root .epd-ct svg,:root:root .epd-mt svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+:root:root :is(.epd-dn,.epd-ct button,.epd-cl button):focus-visible{outline:3px solid #d9b43a;outline-offset:2px}
+:root:root .epd-eg{position:sticky;flex:none;right:calc(-1*var(--pad,20px));width:0;margin-left:-8px;pointer-events:none;transition:opacity .3s}.epd-eg.off{opacity:0}
+:root:root .epd-eg:before{content:"";position:absolute;right:0;top:0;bottom:0;width:60px;background:linear-gradient(90deg,rgba(255,255,255,0),#fff 75%)}
+:root:root .epd-eg:after{content:"";position:absolute;right:14px;top:50%;width:9px;height:9px;margin-top:-5px;border:solid #AA8800;border-width:2.5px 2.5px 0 0;transform:rotate(45deg)}
+/* Σύνδεσμοι με βέλος */
+:root:root:root :is([data-id='bd13a1ba'],[data-id='52b78645'],[data-id='88978320'],[data-id='947c8fab'],[data-id='5a9d3b6e'],[data-id='738c2aa2'],[data-id='b8aa00d0']) {text-decoration:none!important;background:linear-gradient(#AA8800,#AA8800) 0 calc(100% - 7px)/100% 1px no-repeat!important}
+:root:root:root :is([data-id='bd13a1ba'],[data-id='52b78645'],[data-id='88978320'],[data-id='947c8fab'],[data-id='5a9d3b6e'],[data-id='738c2aa2'],[data-id='b8aa00d0']):after{content:"";display:inline-block;width:20px;height:20px;margin-left:10px;vertical-align:-4px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M4 12h15M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M4 12h15M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .3s}
+:root:root:root :is([data-id='bd13a1ba'],[data-id='52b78645'],[data-id='88978320'],[data-id='947c8fab'],[data-id='5a9d3b6e'],[data-id='738c2aa2'],[data-id='b8aa00d0']):hover:after{transform:translateX(5px)}
+@media(prefers-reduced-motion:reduce){.epd-dn i:after,.epd-mq ul{animation:none!important}}
