@@ -37,14 +37,13 @@ html:not(#a) [data-id="1ed9910e"]>span{top:calc(var(--ih) - 22px)!important;righ
 html:not(#a) [data-id="3c12cbab"]{top:calc(var(--ih) + 20px)!important;bottom:auto!important;padding-left:calc(var(--pad) + 62px)!important}
 html:not(#a) [data-id="3c12cbab"]>*{align-self:start!important}
 html:not(#a) [data-id="3c12cbab"]>*>:first-child{font-size:clamp(23px,7vw,30px)!important}
-html:not(#a) [data-id="21df8b35"]>*>:first-child{height:auto!important;aspect-ratio:4/3!important;overflow:visible!important}
-html:not(#a) [data-id="21df8b35"]>*>:first-child:after{display:none!important}
-html:not(#a) [data-id="21df8b35"] h3{top:calc(100% + 16px)!important;left:14px!important;font-size:30px!important}
+html:not(#a) [data-id="21df8b35"]>*>:first-child{height:auto!important;aspect-ratio:4/3!important}
+html:not(#a) [data-id="21df8b35"]>*>:first-child:after{background:linear-gradient(rgba(0,0,0,.55),transparent 50%)!important}
 html:not(#a) [data-id="21df8b35"]>*>:first-child>span{top:auto!important;bottom:10px!important}
-html:not(#a) [data-id="21df8b35"]>*>:last-child{padding:14px 16px 10px 92px!important;min-height:246px!important}
+html:not(#a) [data-id="21df8b35"]>*>:last-child{padding:14px 16px 10px!important}
 }
 /* 26/12 Αρχική: ο τίτλος του χώρου γυρίζει όσο ανοίγει */
-.epd-gy>h2:not(#a){writing-mode:horizontal-tb!important;top:0!important;left:0!important;transform:var(--tt)!important;will-change:transform}
+.epd-gy>:is(h2,h3):not(#a){font-size:100px!important;writing-mode:horizontal-tb!important;top:0!important;left:0!important;transform:var(--tt)!important;will-change:transform}
 </style>
 <script>(()=>{const go=()=>{const c=v=>v<0?0:v>1?1:v,e=x=>x*x*(3-2*x),$=i=>document.querySelector(`[data-id="${i}"]`),phone=matchMedia('(max-width:599px)');
 // φωτογραφία προϊόντος: φεύγει το λευκό γύρω της, ώστε να γεμίζει τον χώρο της
@@ -54,10 +53,13 @@ const pk=()=>trim(document.querySelector('.wp .pk>img'));pk();setTimeout(pk,1500
 const pi=$('5a05fe9');if(pi){const f=()=>trim(pi);pi.complete?f():pi.addEventListener('load',f);pi.addEventListener('load',f)}
 // τίτλοι LIVING, DINING, BEDROOM
 const D=['3fdfaedd','632ecf16','8f01dd15'].map($);if(D.some(x=>!x))return;const tab=matchMedia('(min-width:600px) and (max-width:1024px) and (min-height:500px),(min-width:1025px) and (max-width:1366px) and (min-height:500px) and (pointer:coarse)'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,H=D.map(d=>d.querySelector('h2')),st=$('42f62d0b');let q=0;
-const draw=()=>{q=0;const on=!tab.matches;D.forEach(d=>d.classList.toggle('epd-gy',on));if(!on)return;const W=st.clientWidth,m=W<=900,h=st.clientHeight,op=W-2*(m?Math.max(46,W*.13):Math.max(90,W*.085)),pad=m?16:Math.min(60,W*.04);
-D.forEach((d,n)=>{const w=parseFloat(d.style.width)||d.offsetWidth,hh=d.offsetHeight,L=H[n].offsetWidth/100,T=.86;let g=e(c((w-W*.4)/(op*.97-W*.4)));if(calm)g=+(g>.5);
-const cap=m?Math.min(h*.125,96):Math.min(h*.2,W*.12),R=(1-g)*Math.PI/2,C=Math.cos(R),S=Math.sin(R),fv=Math.min(w*(m?.6:.42),cap,(hh-34)/L),fh=Math.min((op-2*pad)/L,cap),fs=Math.min(fv+(fh-fv)*g,(w-12)/(L*C+T*S)),bw=(L*C+T*S)*fs/2,x0=Math.min(18,w*.12),y0=m?20:26,
-x=Math.min(w-6-bw,Math.max(6+bw,x0+fv*T/2+(pad+fh*L/2-x0-fv*T/2)*g)),y=y0+(L*S+T*C)*fs/2,X=fs*L/2,Y=fs*T/2;
-H[n].style.setProperty('--tt',`translate(${x-X*C+Y*S}px,${y-X*S-Y*C}px) rotate(${90*(1-g)}deg) scale(${fs/100})`)})},ask=()=>{q||=requestAnimationFrame(()=>requestAnimationFrame(draw))},now=()=>{q||=requestAnimationFrame(draw)};
-addEventListener('scroll',now,{passive:true});addEventListener('resize',ask);addEventListener('load',ask);document.fonts&&document.fonts.ready.then(ask);draw()};
+// g: 0 κάθετος, 1 οριζόντιος επάνω· δεν βγαίνει ποτέ έξω από την εικόνα
+const set=(h,w,g,fv,fh,x0,y0,pad)=>{const L=h.offsetWidth/100,T=h.offsetHeight/100,R=(1-g)*Math.PI/2,C=Math.cos(R),S=Math.sin(R),fs=Math.min(fv+(fh-fv)*g,(w-12)/(L*C+T*S)),bw=(L*C+T*S)*fs/2,x=Math.min(w-6-bw,Math.max(6+bw,x0+fv*T/2+(pad+fh*L/2-x0-fv*T/2)*g)),y=y0+(L*S+T*C)*fs/2,X=fs*L/2,Y=fs*T/2;h.style.setProperty('--tt',`translate(${x-X*C+Y*S}px,${y-X*S-Y*C}px) rotate(${90*(1-g)}deg) scale(${fs/100})`)};
+const rail=$('21df8b35'),K=rail?[...rail.children].map(l=>l.firstElementChild):[],Z=K.map(f=>f.querySelector('h3'));
+const draw=()=>{q=0;const on=!tab.matches;D.forEach(d=>d.classList.toggle('epd-gy',on));K.forEach(f=>f.classList.toggle('epd-gy',on));if(!on)return;const W=st.clientWidth,m=W<=900,h=st.clientHeight,op=W-2*(m?Math.max(46,W*.13):Math.max(90,W*.085)),pad=m?16:Math.min(60,W*.04),snap=g=>calm?+(g>.5):e(g);
+D.forEach((d,n)=>{const w=parseFloat(d.style.width)||d.offsetWidth,L=H[n].offsetWidth/100,cap=m?Math.min(h*.125,96):Math.min(h*.2,W*.12);set(H[n],w,snap(c((w-W*.4)/(op*.97-W*.4))),Math.min(w*(m?.6:.42),cap,(d.offsetHeight-34)/L),Math.min((op-2*pad)/L,cap),Math.min(18,w*.12),m?20:26,pad)});
+// THE LOOKS: γυρίζει όταν η σύνθεση έρχεται στο κέντρο
+const V=innerHeight,b=rail&&rail.getBoundingClientRect();if(!b||b.top>V*1.3||b.bottom<-V*.3)return;const v=c((V*.72-b.top)/(V*.42));
+K.forEach((f,n)=>{const r=f.getBoundingClientRect(),w=r.width,L=Z[n].offsetWidth/100,s=c(1.15-Math.abs(r.left+w/2-W/2)/(w*.6)),F=m?44:Math.min(76,w*.1);set(Z[n],w,snap(v*s),Math.min(F,(r.height-34)/L),Math.min(m?46:F,(w-(m?32:170))/L),14,14,16)})},ask=()=>{q||=requestAnimationFrame(()=>requestAnimationFrame(draw))},now=()=>{q||=requestAnimationFrame(draw)};
+rail&&rail.addEventListener('scroll',now,{passive:true});addEventListener('scroll',now,{passive:true});addEventListener('resize',ask);addEventListener('load',ask);document.fonts&&document.fonts.ready.then(ask);draw()};
 document.readyState==='loading'?addEventListener('DOMContentLoaded',()=>setTimeout(go,0)):setTimeout(go,0)})();</script>
